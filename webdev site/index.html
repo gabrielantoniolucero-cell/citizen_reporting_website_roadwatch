@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoadWatch</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#home"><span class="brand-mark"><i></i></span>RoadWatch</a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    <div class="menu" id="menu">
+      <nav class="main" aria-label="Main">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#report" data-nav="report">Report an Issue</a>
+        <a href="#status" data-nav="status">Status Tracking</a>
+      </nav>
+      <a class="btn primary" href="#report">+ Report an Issue</a>
+    </div>
+  </header>
+  <div class="centerline" aria-hidden="true"></div>
+  <main id="app"></main>
+  <footer>
+    <span><b>RoadWatch</b> · City Public Works Department · Infrastructure Issue Tracking</span>
+    <span>Starter build. Reports you file are saved in this browser only.</span>
+    <span>© 2026 RoadWatch</span>
+    <nav class="foot-links" aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="faq.html">FAQ</a></nav>
+  </footer>
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+<script src="admin.js"></script>
+<script>
+(function () {
+  var hdr = document.querySelector('header.top'), tg = document.getElementById('menuToggle'), menu = document.getElementById('menu');
+  if (!hdr || !tg || !menu) return;
+  function set(open) {
+    hdr.classList.toggle('open', open);
+    tg.setAttribute('aria-expanded', String(open));
+    tg.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  tg.addEventListener('click', function () { set(!hdr.classList.contains('open')); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a, .btn')) set(false); });
+  window.addEventListener('hashchange', function () { set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  document.addEventListener('click', function (e) { if (!hdr.contains(e.target)) set(false); });
+  window.matchMedia('(min-width: 721px)').addEventListener('change', function () { set(false); });
+})();
+</script>
+</body>
+</html>

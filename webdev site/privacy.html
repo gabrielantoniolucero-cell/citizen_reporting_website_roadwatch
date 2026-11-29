@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · RoadWatch</title>
+<meta name="description" content="How RoadWatch handles your information.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html#home"><span class="brand-mark"><i></i></span>RoadWatch</a>
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    <div class="menu" id="menu">
+      <nav class="main" aria-label="Main">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#report">Report an Issue</a>
+        <a href="index.html#status">Status Tracking</a>
+      </nav>
+      <a class="btn primary" href="index.html#report">+ Report an Issue</a>
+    </div>
+  </header>
+  <div class="centerline" aria-hidden="true"></div>
+  <main class="doc">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: November 26, 2026</p>
+    <p>RoadWatch lets residents report road and infrastructure problems and follow their progress. This page explains what the site does with your information. It is written for the current starter build, so it will be updated if the way the service works changes.</p>
+
+    <h2>What we collect</h2>
+    <ul>
+      <li><b>Report details:</b> the issue type, your description, the pinned or searched location, a case number and a timestamp.</li>
+      <li><b>Email address:</b> entered on the report form so status updates can be sent to you.</li>
+      <li><b>Device location (optional):</b> if you allow it, your browser shares your position so the map can centre on you and show your location marker.</li>
+    </ul>
+
+    <h2>Where your data is stored</h2>
+    <p>In this build, reports are saved in your own browser (local storage) and nowhere else. They are not uploaded to a server, so clearing your browser data removes them, and they will not appear on other devices. Your device location is used live on the map and is not saved. If you log in as an administrator, a temporary flag is kept in session storage and ends when you close the tab or log out.</p>
+
+    <h2>Third-party services</h2>
+    <p>The site loads some resources from outside providers. When it does, your browser sends them standard connection data such as your IP address and browser type.</p>
+    <ul>
+      <li><b>Map tiles and styles:</b> OpenFreeMap, for the map background.</li>
+      <li><b>Map software:</b> MapLibre GL, delivered from unpkg.</li>
+      <li><b>Address search:</b> Photon (Komoot). Text you type into the address box, and the map position, are sent to it to find matching places.</li>
+      <li><b>Fonts:</b> Google Fonts.</li>
+    </ul>
+    <p>These providers have their own privacy policies, and we do not control how they handle data.</p>
+
+    <h2>How we use information</h2>
+    <ul>
+      <li>To log, display and track the reports you file.</li>
+      <li>To show reported issues on the community map.</li>
+      <li>To contact you about the status of your report.</li>
+    </ul>
+    <p>We do not sell your information and we do not use it for advertising.</p>
+
+    <h2>Public visibility</h2>
+    <p>Reports appear on the community map with their issue type, description, location and status. Please do not put personal details, such as phone numbers or names, in the description. Your email address is not shown on the map.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>You can deny or revoke location permission in your browser settings; the site still works without it.</li>
+      <li>You can remove saved reports by clearing this site&rsquo;s data in your browser.</li>
+      <li>To ask about or correct a report, use the contact details below.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>RoadWatch is intended for general public use and is not directed at children under 13.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:privacy@roadwatch.example">privacy@roadwatch.example</a> (placeholder address; replace it with your department&rsquo;s real contact).</p>
+
+  </main>
+  <footer>
+    <span><b>RoadWatch</b> · City Public Works Department · Infrastructure Issue Tracking</span>
+    <span>Starter build. Reports you file are saved in this browser only.</span>
+    <span>© 2026 RoadWatch</span>
+    <nav class="foot-links" aria-label="Footer"><a href="privacy.html">Privacy Policy</a><a href="faq.html">FAQ</a></nav>
+  </footer>
+</div>
+<script src="menu.js"></script>
+</body>
+</html>
